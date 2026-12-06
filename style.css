@@ -255,7 +255,8 @@ header a.header-link:hover { text-decoration: none; }
 .app-icon.tiktok  { color: #ff6d94; border-color: #ff0044; background: var(--bg); }
 .app-icon.carc    { color: #c8a24b; border-color: #c8a24b; background: var(--bg); }
 .app-icon.vchg    { color: #00e5c7; border-color: #00e5c7; background: var(--bg); }
-.app-icon.mon     { color: #7c9cff; border-color: #7c9cff; background: var(--bg); }
+/* An app's own icon, drawn from its source (figures/<app>/icon.svg), in place of a letter tile. */
+.app-icon-img     { border: 0; display: block; }
 
 .app-name {
   font-size: 1.15rem;
