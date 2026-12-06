@@ -2,22 +2,22 @@
   <title id="t">BS-VChanger signal path</title>
   <desc id="d">Schematic of the Deep Voice profile. A microphone feeds six effect stages in a row: clean mic, noise, pitch at minus 4 semitones, and compressor are on; reverb and gain are bypassed. A splitter then feeds a speaker and VB-CABLE.</desc>
   <style>
-    .line { fill: none; stroke: #6f8ca8; stroke-width: 1.5; }
-    .thin { fill: none; stroke: #3f5972; stroke-width: 1; }
-    .box { fill: #0d1927; stroke: #6f8ca8; stroke-width: 1.5; }
-    .on { fill: #1b1422; stroke: #ff0044; stroke-width: 2; }
-    .signal { fill: none; stroke: #ff0044; stroke-width: 2.5; }
-    .off { fill: none; stroke: #6f8ca8; stroke-width: 1.5; stroke-dasharray: 5 5; }
-    .led { fill: #ff0044; }
-    .led-off { fill: #263a50; stroke: #3f5972; }
-    text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #cfe0f0; }
+    .line { fill: none; stroke: #6f97a3; stroke-width: 1.5; }
+    .thin { fill: none; stroke: #4a737d; stroke-width: 1; }
+    .box { fill: #08161f; stroke: #6f97a3; stroke-width: 1.5; }
+    .on { fill: #0e2430; stroke: #80cbde; stroke-width: 2; }
+    .signal { fill: none; stroke: #80cbde; stroke-width: 2.5; }
+    .off { fill: none; stroke: #6f97a3; stroke-width: 1.5; stroke-dasharray: 5 5; }
+    .led { fill: #80cbde; }
+    .led-off { fill: #1c2b37; stroke: #4a737d; }
+    text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #cfe6ec; }
     .label { font-size: 13px; font-weight: 700; text-anchor: middle; }
-    .note { font-size: 11px; fill: #a9bdd1; text-anchor: middle; }
-    .value { font-size: 12px; fill: #ff6d94; text-anchor: middle; font-weight: 700; }
-    .corner { font-size: 11px; fill: #a9bdd1; }
+    .note { font-size: 11px; fill: #95b8c1; text-anchor: middle; }
+    .value { font-size: 12px; fill: #f99d1b; text-anchor: middle; font-weight: 700; }
+    .corner { font-size: 11px; fill: #95b8c1; }
   </style>
 
-  <rect width="960" height="470" fill="#0f1b2a"/>
+  <rect width="960" height="470" fill="#0b1a25"/>
   <text class="corner" x="20" y="28">FIG. 1</text>
   <text class="corner" x="940" y="28" text-anchor="end">BS-VCHANGER SIGNAL PATH</text>
   <text class="corner" x="20" y="452">PROFILE SHOWN: DEEP VOICE</text>

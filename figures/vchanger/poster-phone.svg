@@ -2,21 +2,21 @@
   <title id="t">BS-VChanger signal path</title>
   <desc id="d">Schematic of the Deep Voice profile. A microphone feeds six effect stages in a column: clean mic, noise, pitch at minus 4 semitones, and compressor are on; reverb and gain are bypassed. A splitter then feeds a monitor speaker and VB-CABLE.</desc>
   <style>
-    .signal { fill: none; stroke: #ff0044; stroke-width: 3; }
-    .box { fill: #0d1927; stroke: #6f8ca8; stroke-width: 1.5; }
-    .on { fill: #1b1422; stroke: #ff0044; stroke-width: 2; }
-    .off { fill: #0d1927; stroke: #6f8ca8; stroke-width: 1.5; stroke-dasharray: 5 5; }
-    .led { fill: #ff0044; }
-    .led-off { fill: #263a50; stroke: #3f5972; }
-    text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #cfe0f0; }
+    .signal { fill: none; stroke: #80cbde; stroke-width: 3; }
+    .box { fill: #08161f; stroke: #6f97a3; stroke-width: 1.5; }
+    .on { fill: #0e2430; stroke: #80cbde; stroke-width: 2; }
+    .off { fill: #08161f; stroke: #6f97a3; stroke-width: 1.5; stroke-dasharray: 5 5; }
+    .led { fill: #80cbde; }
+    .led-off { fill: #1c2b37; stroke: #4a737d; }
+    text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #cfe6ec; }
     .label { font-size: 17px; font-weight: 700; }
-    .note { font-size: 14px; fill: #a9bdd1; text-anchor: end; }
-    .value { font-size: 15px; fill: #ff6d94; font-weight: 700; text-anchor: end; }
-    .corner { font-size: 13px; fill: #a9bdd1; }
+    .note { font-size: 14px; fill: #95b8c1; text-anchor: end; }
+    .value { font-size: 15px; fill: #f99d1b; font-weight: 700; text-anchor: end; }
+    .corner { font-size: 13px; fill: #95b8c1; }
     .middle { text-anchor: middle; }
   </style>
 
-  <rect width="400" height="700" fill="#0f1b2a"/>
+  <rect width="400" height="700" fill="#0b1a25"/>
   <text class="corner" x="16" y="28">FIG. 1</text>
   <text class="corner" x="384" y="28" text-anchor="end">DEEP VOICE PROFILE</text>
 
