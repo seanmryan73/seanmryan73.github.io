@@ -22,6 +22,8 @@ Before creating a source file or script, or setting a version, read `Reference/A
 - **Every page has a meta CSP** — it refuses scripts and frames. `index.html` loads images only from this site and `img.shields.io`; `privacy.html` and `terms.html` (since 2026-12-05) only from this site. A new page copies the policy, and a new image host or other external resource must be added to it or the browser blocks it.
 - **Do not delete TikTok verification files** — `tiktokQ6MewTAmWH90sVhOtPO4AgCS6DJKBMjj.txt` must stay at repo root; TikTok may re-verify at any time.
 - **Footer must link to Terms and Privacy** — required by TikTok app review guidelines.
+- **No personal email in footers** — the footer Contact link goes to this repo's GitHub Issues (2026-12-05, vault `About-Screen-Standards.md`). The privacy and terms pages' own Contact sections still give the email until Sean decides on a project address: privacy questions shouldn't go to a public issue tracker, and the TikTok repo is private.
+- **Download help panel** — `index.html` explains the SmartScreen, browser and UAC prompts for the unsigned exes. Update or remove it when an app becomes code-signed.
 - **Shared style.css** — changes affect all three pages (index, privacy, terms). Test all three after any CSS edit.
 
 ## Working rules
