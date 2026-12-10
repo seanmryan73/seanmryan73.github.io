@@ -26,6 +26,7 @@ Before creating a source file or script, or setting a version, read `Reference/A
 - **Download help panel** — `index.html` explains the SmartScreen, browser and UAC prompts for the unsigned exes. Update or remove it when an app becomes code-signed.
 - **Shared style.css** — changes affect all four pages (index, privacy, terms, `cv-kjyo8maj/`). Test them all after any CSS edit.
 - **`cv-kjyo8maj/` is Sean's unlisted job-hunting page** (2026-12-10), shared by link only. Keep its `noindex` robots meta, never link to it from another page, a sitemap or `robots.txt` (a `Disallow` line would advertise it), and use `../` for its links to the site's files. Sean asks for updates to it; there is no schedule.
+- **`zj-jvp5eglo/` is "Zosafina", the unlisted job-search page for Sean's daughter** (2026-12-10), shared by link only, with the same unlisted rules as `cv-kjyo8maj/`. It has its own `style.css` (the shared one is not loaded) and is exempt from the Terms/Privacy footer rule, which is for the app pages. Search: Bloomington-Normal, IL only; full-time; $19/hour or $40,000/year and up (a range that only reaches $19 at its top is flagged); all four kinds (classroom, early childhood programs, working with families, outside the classroom). She has a degree in early childhood development, an Illinois teaching license and works in a day care. On "update the search": re-search, replace the openings, change both "updated" dates, keep the "check it is still open" note, and link only URLs found in the search.
 
 ## Working rules
 
