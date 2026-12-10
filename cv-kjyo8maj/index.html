@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; img-src 'self' https://img.shields.io; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Sean Ryan — IT and infrastructure. PowerShell and Rust tools that troubleshoot, audit and monitor Windows systems, shipped with tests, CI and security checks.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seanmryan73.github.io/cv-kjyo8maj/">
+  <meta property="og:title" content="Sean Ryan — IT &amp; infrastructure, Windows automation">
+  <meta property="og:description" content="PowerShell and Rust tools that troubleshoot, audit and monitor Windows systems, shipped with tests, CI and security checks.">
+  <meta property="og:image" content="https://seanmryan73.github.io/figures/vchanger/poster.png">
+  <meta property="og:image:alt" content="Schematic of BS-VChanger's audio path, from microphone through effect stages to a monitor speaker and VB-CABLE.">
+  <title>Sean Ryan — IT &amp; Infrastructure | BagPipes</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo-mark">BS</div>
+  <div>
+    <div class="site-name">BagPipes</div>
+    <div class="site-sub">Sean Ryan &middot; IT &amp; infrastructure</div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="open-to-work"><span class="otw-dot" aria-hidden="true"></span>Open to IT &amp; infrastructure roles</p>
+    <p class="eyebrow">IT &amp; infrastructure &middot; Windows automation</p>
+    <h1>I automate Windows.<br><span>Built right.</span></h1>
+    <p>I'm Sean Ryan, and I'm looking for IT and infrastructure roles. I build PowerShell and
+      Rust tools that troubleshoot, audit and monitor Windows systems, and I ship them with
+      tests, CI and a security check before anything goes public.</p>
+    <div class="hero-actions">
+      <a href="#it-work" class="btn btn-primary">See my IT work</a>
+      <a href="#skills" class="btn btn-ghost">Skills</a>
+      <a href="https://github.com/seanmryan73" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </section>
+
+  <h2 class="section-label" id="it-work">IT &amp; automation</h2>
+  <div class="apps">
+
+    <!-- WinTools -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon wint">WT</div>
+        <div>
+          <div class="app-name">WinTools</div>
+          <div class="app-type">PowerShell &mdash; Remote server troubleshooting</div>
+        </div>
+      </div>
+      <p class="app-desc">
+        One dashboard for querying Windows servers over WinRM: uptime, pending reboots,
+        installed updates, event logs, services, disk space, network configuration, shares,
+        local administrators, scheduled tasks and firewall rules, for many servers side by side.
+        Read-only, so it never changes a target machine. Results filter, compare and export to CSV.
+      </p>
+      <div class="tag-row">
+        <span class="tag">PowerShell</span>
+        <span class="tag">WinRM</span>
+        <span class="tag">WinForms</span>
+        <span class="tag">CI</span>
+      </div>
+      <div class="app-links">
+        <span class="status-chip">Private repository</span>
+      </div>
+    </div>
+
+    <!-- BS-SysAudit -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon audit">SA</div>
+        <div>
+          <div class="app-name">BS-SysAudit</div>
+          <div class="app-type">Rust &mdash; Hardware and software inventory</div>
+        </div>
+      </div>
+      <p class="app-desc">
+        On-demand inventory of a Windows machine's hardware, devices and installed software,
+        taken as a read-only, point-in-time snapshot and browsable in a desktop GUI, for
+        troubleshooting without leaving anything running.
+      </p>
+      <div class="tag-row">
+        <span class="tag">Rust</span>
+        <span class="tag">WMI</span>
+        <span class="tag">Registry</span>
+        <span class="tag">Inventory</span>
+      </div>
+      <div class="app-links">
+        <span class="status-chip">Private repository</span>
+      </div>
+    </div>
+
+    <!-- RepoTools -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon repo">RT</div>
+        <div>
+          <div class="app-name">RepoTools</div>
+          <div class="app-type">PowerShell &mdash; Repository inventory and builds</div>
+        </div>
+      </div>
+      <p class="app-desc">
+        Lines up every GitHub repository against its local clones and documentation, flags work
+        that exists on only one machine, frees rebuildable build output after a full preview,
+        and batch-builds Rust releases.
+      </p>
+      <div class="tag-row">
+        <span class="tag">PowerShell</span>
+        <span class="tag">GitHub CLI</span>
+        <span class="tag">Inventory</span>
+      </div>
+      <div class="app-links">
+        <span class="status-chip">Private repository</span>
+      </div>
+    </div>
+
+    <!-- How I work -->
+    <div class="app-card practice">
+      <div class="app-name">How I work</div>
+      <ul class="practice-list">
+        <li><strong>Read-only by default.</strong> Diagnostic tools never change the systems they inspect.</li>
+        <li><strong>Tested and CI-gated.</strong> Builds, linting and tests run in GitHub Actions before a release.</li>
+        <li><strong>Verified releases.</strong> SHA-256 checksums, licence notices, and builds scrubbed of personal paths.</li>
+        <li><strong>Security before publishing.</strong> A written checklist for secrets, personal data, access and dependencies.</li>
+        <li><strong>Documented.</strong> Written standards and runbooks, kept current as the work changes.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <h2 class="section-label" id="skills">Skills</h2>
+  <div class="skills">
+    <div class="skill-group">
+      <h3>Windows administration</h3>
+      <p>Remote troubleshooting over WinRM &middot; event logs &middot; services and scheduled tasks &middot;
+        updates and pending reboots &middot; disks, shares and local admins &middot; firewall rules &middot; registry</p>
+    </div>
+    <div class="skill-group">
+      <h3>Automation and scripting</h3>
+      <p>PowerShell (scripts and WinForms GUIs) &middot; WMI / CIM &middot; CSV reporting &middot;
+        GitHub CLI &middot; Rust for fast, single-file Windows tools</p>
+    </div>
+    <div class="skill-group">
+      <h3>Monitoring and diagnostics</h3>
+      <p>Hardware and software inventory &middot; live CPU, GPU, memory, disk and network monitoring &middot;
+        Windows event tracing (ETW) &middot; Windows event log analysis &middot; structured logging</p>
+    </div>
+    <div class="skill-group">
+      <h3>Delivery and security</h3>
+      <p>Git and GitHub &middot; GitHub Actions CI &middot; automated tests &middot; release checksums &middot;
+        dependency and licence auditing &middot; pre-release security review &middot; written runbooks</p>
+    </div>
+  </div>
+
+  <figure class="figure-sheet">
+    <div class="figure-frame">
+      <picture>
+        <source media="(max-width: 560px)" srcset="../figures/vchanger/poster-phone.svg" width="400" height="700">
+        <img src="../figures/vchanger/poster.svg" width="960" height="470" alt="Schematic of BS-VChanger's audio path using the Deep Voice profile. A microphone feeds six effect stages: clean mic, noise suppression, pitch at minus 4 semitones and compressor are on, while reverb and gain are bypassed. A splitter then feeds a monitor speaker and VB-CABLE.">
+      </picture>
+    </div>
+    <figcaption class="figure-caption">
+      How BS-VChanger routes your voice, shown with six of its 17 effects. Each profile switches
+      effects on and sets their values; this is the built-in Deep Voice profile.
+    </figcaption>
+  </figure>
+
+  <h2 class="section-label">Desktop and web apps</h2>
+
+  <div class="apps">
+
+    <!-- TillyTally -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon carc">TT</div>
+        <div>
+          <div class="app-name">TillyTally</div>
+          <div class="app-type">Progressive Web App &mdash; Board game scorer</div>
+        </div>
+      </div>
+      <p class="app-desc">
+        Unofficial score tracker for Carcassonne. Supports 2–6 players, full scoring rules
+        including Cathedral and Inn expansions, a dice roller, undo, and persistent game state.
+        Installable on iOS, Android, and desktop — works offline.
+      </p>
+      <div class="tag-row">
+        <span class="tag">PWA</span>
+        <span class="tag">Offline</span>
+        <span class="tag">Vanilla JS</span>
+        <span class="tag">Board game</span>
+      </div>
+      <div class="app-links">
+        <a href="https://seanmryan73.github.io/BS-Carcassonne/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Open App</a>
+        <a href="https://github.com/seanmryan73/BS-Carcassonne" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="status-chip">Live</span>
+      </div>
+    </div>
+
+    <!-- BS-VChanger -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon vchg">VC</div>
+        <div>
+          <div class="app-name">BS-VChanger</div>
+          <div class="app-type">Windows Desktop App &mdash; Real-time voice changer</div>
+        </div>
+      </div>
+      <p class="app-desc">
+        Real-time voice changer with 27 built-in profiles and 17 DSP effects, including
+        RNNoise-based noise suppression, pitch shifting, and reverb. Routes processed audio
+        to speakers/headphones and to VB-CABLE for use in Teams, Discord, Zoom, or OBS.
+        Ships as a single ~5&nbsp;MB standalone EXE &mdash; no installer.
+      </p>
+      <div class="tag-row">
+        <span class="tag">Rust</span>
+        <span class="tag">Windows</span>
+        <span class="tag">WASAPI</span>
+        <span class="tag">Audio DSP</span>
+      </div>
+      <div class="app-links">
+        <a href="https://github.com/seanmryan73/BS-VChanger-Rust/releases/latest/download/bs-vchanger.exe" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download</a>
+        <a href="https://github.com/seanmryan73/BS-VChanger-Rust" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <img class="release-badge" src="https://img.shields.io/github/v/release/seanmryan73/BS-VChanger-Rust?style=flat-square&amp;label=latest&amp;labelColor=142437&amp;color=29405a" height="20" alt="Latest BS-VChanger release version">
+      </div>
+    </div>
+
+    <!-- BS-ComputerMonitor -->
+    <div class="app-card">
+      <div class="app-header">
+        <img class="app-icon app-icon-img" src="../figures/computer-monitor/icon.svg" width="44" height="44" alt="">
+        <div>
+          <div class="app-name">BS-ComputerMonitor</div>
+          <div class="app-type">Windows Desktop App &mdash; System monitor</div>
+        </div>
+      </div>
+      <p class="app-desc">
+        Piping-fast Windows system monitor with a GPU-accelerated egui UI. Tracks CPU, memory,
+        GPU, network, disk, temperature, and foreground app FPS with live sparklines, session
+        peaks, and animated warn/crit thresholds in a frameless custom-chrome window.
+      </p>
+      <div class="tag-row">
+        <span class="tag">Rust</span>
+        <span class="tag">Windows</span>
+        <span class="tag">egui</span>
+        <span class="tag">System monitor</span>
+      </div>
+      <div class="app-links">
+        <a href="https://github.com/seanmryan73/BS-ComputerMonitor/releases/latest/download/bc-computer-monitor.exe" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download</a>
+        <a href="https://github.com/seanmryan73/BS-ComputerMonitor" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <img class="release-badge" src="https://img.shields.io/github/v/release/seanmryan73/BS-ComputerMonitor?style=flat-square&amp;label=latest&amp;labelColor=142437&amp;color=29405a" height="20" alt="Latest BS-ComputerMonitor release version">
+      </div>
+    </div>
+
+    <!-- BagPipes TikTok Auto -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon tiktok">BT</div>
+        <div>
+          <div class="app-name">BagPipes TikTok Auto</div>
+          <div class="app-type">Windows Desktop App &mdash; Video pipeline</div>
+        </div>
+      </div>
+      <p class="app-desc">
+        Crops horizontal Fortnite gameplay clips to 9:16 vertical format using ffmpeg and
+        uploads them to TikTok automatically via the Content Posting API. Built with Rust
+        and egui; OAuth 2.0 with PKCE handles TikTok authentication.
+      </p>
+      <div class="tag-row">
+        <span class="tag">Rust</span>
+        <span class="tag">Windows</span>
+        <span class="tag">TikTok API</span>
+        <span class="tag">ffmpeg</span>
+      </div>
+      <div class="app-links">
+        <span class="status-chip">In development</span>
+        <a href="../terms.html" class="btn btn-ghost">Terms</a>
+        <a href="../privacy.html" class="btn btn-ghost">Privacy Policy</a>
+      </div>
+    </div>
+
+  </div>
+
+  <section class="download-help" aria-labelledby="download-help-title">
+   <div class="download-help-panel">
+    <h2 id="download-help-title" class="section-label">If Windows blocks a download</h2>
+    <p>
+      BS-VChanger and BS-ComputerMonitor aren't code-signed yet, so Windows and your browser
+      warn about them. They are safe to run if you trust this source, and the code is on GitHub.
+    </p>
+    <ol>
+      <li><strong>Browser says the file "isn't commonly downloaded":</strong> open Downloads, choose
+        <strong>&hellip;</strong> next to the file, then <strong>Keep</strong> (in Edge, <strong>Show more</strong> &rarr; <strong>Keep anyway</strong>).</li>
+      <li><strong>"Windows protected your PC":</strong> choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+      <li><strong>User Account Control</strong> (BS-ComputerMonitor only) shows "Unknown publisher": choose
+        <strong>Yes</strong>. It needs administrator rights to read GPU load, temperatures and FPS.</li>
+    </ol>
+    <p class="download-help-note">
+      Each release page lists the file's SHA-256 checksum, so you can check the download wasn't corrupted.
+    </p>
+   </div>
+  </section>
+</main>
+
+<footer>
+  <span>&copy; 2026 Sean Ryan / BagPipes</span>
+  <nav>
+    <a href="https://ko-fi.com/bagofpipes" target="_blank" rel="noopener noreferrer">Support</a>
+    <a href="https://github.com/seanmryan73" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="../terms.html">Terms of Service</a>
+    <a href="../privacy.html">Privacy Policy</a>
+    <a href="https://github.com/seanmryan73/seanmryan73.github.io/issues" target="_blank" rel="noopener noreferrer">Contact</a>
+  </nav>
+</footer>
+
+</body>
+</html>

@@ -282,6 +282,9 @@ header a.header-link:hover { text-decoration: none; }
 .app-icon.tiktok  { color: #ff6d94; border-color: #ff0044; background: var(--bg); }
 .app-icon.carc    { color: #c8a24b; border-color: #c8a24b; background: var(--bg); }
 .app-icon.vchg    { color: #00e5c7; border-color: #00e5c7; background: var(--bg); }
+.app-icon.wint    { color: #f99d1b; border-color: #f99d1b; background: var(--bg); }
+.app-icon.audit   { color: #80cbde; border-color: #80cbde; background: var(--bg); }
+.app-icon.repo    { color: #b39ddb; border-color: #b39ddb; background: var(--bg); }
 /* An app's own icon, drawn from its source (figures/<app>/icon.svg), in place of a letter tile. */
 .app-icon-img     { border: 0; display: block; }
 
@@ -509,3 +512,30 @@ code {
 .download-help ol { padding-left: 1.25rem; margin: 1rem 0; }
 .download-help li { margin-bottom: .5rem; }
 .download-help-note { font-size: .9rem; margin-bottom: 0; }
+
+/* "How I work" card in the IT section */
+.practice-list { list-style: none; padding: 0; margin: 1rem 0 0; }
+.practice-list li { color: var(--muted); line-height: 1.55; padding: 0.45rem 0 0.45rem 1.4rem; position: relative; border-top: 1px solid var(--border); }
+.practice-list li:first-child { border-top: 0; }
+.practice-list li::before { content: ">"; position: absolute; left: 0; color: var(--accent-alt); font-family: var(--mono); }
+.practice-list strong { color: var(--text); }
+
+/* Job-seeking: open-to-work line, hero buttons, skills grid */
+.hero p.open-to-work, .open-to-work {
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  font-family: var(--mono); font-size: 0.8rem; color: var(--text);
+  border: 1px solid var(--border); background: var(--surface);
+  padding: 0.35rem 0.75rem; margin-bottom: 1.25rem;
+}
+.otw-dot { width: 8px; height: 8px; border-radius: 50%; background: #4fd18b; box-shadow: 0 0 10px rgba(79, 209, 139, 0.7); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.skills {
+  max-width: var(--page); margin: 0 auto;
+  padding: 1.25rem 2rem clamp(3rem, 7vw, 5rem);
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.25rem;
+}
+.skill-group { background: var(--surface); border: 1px solid var(--border); border-top: 2px solid var(--accent); padding: 1.25rem 1.5rem; }
+.skill-group h3 { font-size: 1rem; color: var(--text); margin-bottom: 0.5rem; }
+.skill-group p { color: var(--muted); line-height: 1.6; font-size: 0.95rem; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

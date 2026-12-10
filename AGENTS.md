@@ -24,7 +24,8 @@ Before creating a source file or script, or setting a version, read `Reference/A
 - **Footer must link to Terms and Privacy** — required by TikTok app review guidelines.
 - **No personal email in footers** — the footer Contact link goes to this repo's GitHub Issues (2026-12-05, vault `About-Screen-Standards.md`). The privacy and terms pages' own Contact sections still give the email until Sean decides on a project address: privacy questions shouldn't go to a public issue tracker, and the TikTok repo is private.
 - **Download help panel** — `index.html` explains the SmartScreen, browser and UAC prompts for the unsigned exes. Update or remove it when an app becomes code-signed.
-- **Shared style.css** — changes affect all three pages (index, privacy, terms). Test all three after any CSS edit.
+- **Shared style.css** — changes affect all four pages (index, privacy, terms, `cv-kjyo8maj/`). Test them all after any CSS edit.
+- **`cv-kjyo8maj/` is Sean's unlisted job-hunting page** (2026-12-10), shared by link only. Keep its `noindex` robots meta, never link to it from another page, a sitemap or `robots.txt` (a `Disallow` line would advertise it), and use `../` for its links to the site's files. Sean asks for updates to it; there is no schedule.
 
 ## Working rules
 
