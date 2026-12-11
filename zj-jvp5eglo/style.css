@@ -45,3 +45,9 @@ ul.plain li span { color: var(--muted); font-size: 0.95rem; }
 .ideas li { margin: 0.45rem 0 0.45rem 1.1rem; }
 .ideas li b { color: var(--text); }
 footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }
+
+.criteria { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--coral); border-radius: 12px; padding: 0.4rem 1.2rem 1rem; margin-top: 1.5rem; }
+.criteria h2 { margin-top: 0.8rem; font-size: 1.2rem; }
+.criteria ul { list-style: none; margin: 0.4rem 0; }
+.criteria li { padding: 0.15rem 0; }
+p.small { color: var(--muted); font-size: 0.9rem; margin-top: 0.75rem; }
