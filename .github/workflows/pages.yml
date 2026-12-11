@@ -25,10 +25,19 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      # Copy only the site's files, so the agent notes in AGENTS.md and
+      # CLAUDE.md stay in the repo and are not served on the public site.
+      - name: Collect site files
+        run: |
+          mkdir _site
+          git ls-files -z \
+            | grep -zv -e '^AGENTS\.md$' -e '^CLAUDE\.md$' -e '^\.github/' -e '^\.gitattributes$' \
+            | xargs -0 cp --parents -t _site
+
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: _site
 
   deploy:
     environment:
