@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; img-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Privacy Policy for BagPipes TikTok Auto — a Windows desktop app that crops and uploads videos to TikTok.">
-  <title>Privacy Policy — BagPipes TikTok Auto</title>
+  <meta name="description" content="Privacy Policy for BagPipes apps: TillyTally, BS-ComputerMonitor and BagPipes TikTok Auto.">
+  <title>Privacy Policy — BagPipes</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -26,81 +26,85 @@
     <a href="index.html" class="back-link">Back to home</a>
 
     <h1 class="page-title">Privacy Policy</h1>
-    <div class="page-scope">Applies to: BagPipes TikTok Auto (Windows desktop app)</div>
-    <div class="effective">Effective date: June 29, 2026</div>
+    <div class="page-scope">Applies to: TillyTally, BS-ComputerMonitor, and BagPipes TikTok Auto (no longer offered for download)</div>
+    <div class="effective">Effective date: December 29, 2026</div>
 
     <div class="prose">
 
       <h2>Overview</h2>
       <p>
-        BagPipes TikTok Auto is a Windows desktop application that crops horizontal video
-        clips to 9:16 vertical format and uploads them to TikTok via the TikTok Content
-        Posting API. This policy explains what data the app accesses, how it is used, and
-        your rights as a user.
+        None of these apps send your data to the developer. They contain no analytics,
+        tracking, advertising or crash-reporting services. What each app keeps, it keeps on
+        your own device, as described below.
       </p>
 
-      <h2>TikTok permissions requested</h2>
-      <p>The app requests the following TikTok OAuth scopes when you authorize it:</p>
+      <h2>TillyTally</h2>
+      <p>
+        TillyTally runs in your web browser. Player names, colors, scores and the game in
+        progress are saved in your browser's local storage on your device, so a game survives a
+        refresh. They are never sent anywhere.
+      </p>
+      <p>
+        The app's own files are cached by your browser so it works offline. TillyTally and this
+        site are hosted on GitHub Pages; GitHub may keep standard web server logs, such as IP
+        addresses, under its own privacy statement.
+      </p>
+      <p>
+        <strong>Delete your data:</strong> clear this site's data in your browser's settings,
+        or uninstall the app from your home screen.
+      </p>
+
+      <h2>BS-ComputerMonitor</h2>
+      <p>
+        BS-ComputerMonitor reads your PC's own statistics from Windows and shows them. It does
+        not send those statistics anywhere.
+      </p>
       <ul>
-        <li><strong>video.upload</strong> — to upload video files to your TikTok account.</li>
-        <li><strong>video.publish</strong> — to publish uploaded videos as posts on your TikTok account.</li>
+        <li><strong>Network:</strong> while it runs, it sends an ICMP ping to one target every
+          5 seconds to measure latency, even if the PING card is hidden. The default target is
+          <code>1.1.1.1</code> (Cloudflare), and you can change it in Settings.</li>
+        <li><strong>Frame rate:</strong> to count frames it uses Windows event tracing and
+          Windows Graphics Capture on the foreground window. Captured frames are counted and
+          discarded, never saved. The window's title is read so the FPS card can show it.</li>
+        <li><strong>Other programs:</strong> program names, CPU time and memory come from the
+          process list Windows keeps. The app never opens another program or reads its memory.</li>
+        <li><strong>Administrator rights:</strong> it asks for them because GPU load,
+          temperatures and frame counting need them.</li>
+      </ul>
+      <p>Settings and logs stay on your PC, in:</p>
+      <code class="mono">%APPDATA%\BSComputerMonitor\</code>
+      <code class="mono">%LOCALAPPDATA%\BSComputerMonitor\logs\</code>
+      <p><strong>Delete your data:</strong> delete those two folders.</p>
+
+      <h2>BagPipes TikTok Auto</h2>
+      <p>
+        BagPipes TikTok Auto is no longer offered for download. This section stays for anyone
+        who used it. It was a Windows desktop application that cropped horizontal video clips to
+        9:16 vertical format and uploaded them to TikTok through the TikTok Content Posting API.
+      </p>
+      <p>When you authorized it, it requested these TikTok OAuth scopes:</p>
+      <ul>
+        <li><strong>video.upload</strong> &mdash; to upload video files to your TikTok account.</li>
+        <li><strong>video.publish</strong> &mdash; to publish uploaded videos as posts on your TikTok account.</li>
       </ul>
       <p>
-        The app does not access your TikTok profile, follower list, messages, comments,
-        analytics, or any other account data beyond what is needed to upload and publish
-        videos on your behalf.
+        It did not access your TikTok profile, follower list, messages, comments, analytics, or
+        any other account data. TikTok's access and refresh tokens were stored only on your PC,
+        in <code>%APPDATA%\BSTikTokAuto\tokens.json</code>, and used only for calls from the app
+        to TikTok's own API (<code>open.tiktokapis.com</code> and <code>www.tiktok.com</code>).
+        Preferences were kept in <code>%APPDATA%\BSTikTokAuto\settings.json</code>, and processed
+        videos in <code>%APPDATA%\BSTikTokAuto\processed\</code> before upload. The developer
+        never received your tokens or videos.
       </p>
-
-      <h2>How your data is stored</h2>
-      <p>
-        After you authorize the app, TikTok issues an access token and a refresh token.
-        These are stored exclusively on your local PC at:
-      </p>
-      <code class="mono">%APPDATA%\BSTikTokAuto\tokens.json</code>
-      <p>
-        These tokens are never transmitted to any server, database, or third party
-        controlled by the developer. They exist solely on your machine and are used
-        only to authenticate API calls made directly from the app to TikTok's servers.
-      </p>
-      <p>App preferences are stored locally at:</p>
-      <code class="mono">%APPDATA%\BSTikTokAuto\settings.json</code>
-      <p>These settings contain no personal information.</p>
-
-      <h2>Video files</h2>
-      <p>
-        The app processes video files that you select. It crops and encodes them locally
-        using ffmpeg and stores the output temporarily at:
-      </p>
-      <code class="mono">%APPDATA%\BSTikTokAuto\processed\</code>
-      <p>
-        Processed videos are uploaded directly to TikTok's API from your machine.
-        The developer does not receive copies of your video files.
-      </p>
-
-      <h2>Third-party services</h2>
-      <p>
-        The app communicates only with TikTok's official API endpoints
-        (<code>open.tiktokapis.com</code> and <code>www.tiktok.com</code>).
-        No analytics, tracking, advertising, or crash-reporting services are included.
-      </p>
-
-      <h2>Your rights</h2>
       <ul>
-        <li>
-          <strong>Revoke access</strong> — Revoke the app's TikTok authorization at any
-          time from your TikTok account under
-          <em>Settings &amp; Privacy → Security → Authorized Apps</em>.
-        </li>
-        <li>
-          <strong>Delete local data</strong> — Delete
-          <code>%APPDATA%\BSTikTokAuto\</code> to remove all locally stored tokens
-          and settings.
-        </li>
+        <li><strong>Revoke access:</strong> in TikTok, under
+          <em>Settings &amp; Privacy &rarr; Security &rarr; Authorized Apps</em>.</li>
+        <li><strong>Delete local data:</strong> delete <code>%APPDATA%\BSTikTokAuto\</code>.</li>
       </ul>
 
       <h2>Children's privacy</h2>
       <p>
-        The app is not directed at children under 13 and does not knowingly collect
+        These apps are not directed at children under 13 and do not knowingly collect
         information from anyone under 13.
       </p>
 
