@@ -302,7 +302,6 @@ header a.header-link:hover { text-decoration: none; }
 }
 
 .app-icon.tiktok  { color: #ff6d94; border-color: #ff0044; background: var(--surface-raised); }
-.app-icon.carc    { color: #c8a24b; border-color: #c8a24b; background: var(--surface-raised); }
 .app-icon.vchg    { color: #00e5c7; border-color: #00e5c7; background: var(--surface-raised); }
 .app-icon.wint    { color: #f99d1b; border-color: #f99d1b; background: var(--surface-raised); }
 .app-icon.audit   { color: var(--accent-text); border-color: var(--accent-text); background: var(--surface-raised); }
