@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+  <title id="t">Where BS-ComputerMonitor's numbers come from</title>
+  <desc id="d">Five Windows sources, sysinfo, PDH counters, WMI, ETW events and ICMP echo, feed the app's collector threads, which fill eight cards in its window: CPU, MEM, FPS, GPU, NET, DISK, TEMP and PING. The bars and lines in the cards are illustrative, not readings.</desc>
+  <style>
+    .box { fill: #2b2b2b; stroke: #5b9683; stroke-width: 1.5; }
+    .hub { fill: #2b2b2b; stroke: #a4c0bf; stroke-width: 2; }
+    .win { fill: #2b2b2b; stroke: #ccd1ea; stroke-width: 1.5; }
+    .bar { fill: #404040; }
+    .fill { fill: #799189; }
+    .line { fill: none; stroke: #5b9683; stroke-width: 1.5; }
+    .signal { fill: none; stroke: #a4c0bf; stroke-width: 2.5; }
+    .spark { fill: none; stroke: #a4c0bf; stroke-width: 1.5; }
+    .rule { stroke: #404040; stroke-width: 1; }
+    text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #e5e8f7; }
+    .label { font-size: 13px; font-weight: 700; }
+    .note { font-size: 11px; fill: #b2b5c8; }
+    .card { font-size: 12px; font-weight: 700; fill: #a4c0bf; }
+    .corner { font-size: 11px; fill: #b2b5c8; }
+    .mid { text-anchor: middle; }
+    .end { text-anchor: end; }
+  </style>
+
+  <rect width="960" height="470" fill="#353535"/>
+
+  <text class="corner" x="20" y="28">FIG. 1</text>
+  <text class="corner end" x="940" y="28">BS-COMPUTERMONITOR DATA PATH</text>
+  <text class="corner" x="40" y="60">WINDOWS SOURCES</text>
+  <rect class="box" x="40" y="72" width="270" height="56" rx="4"/>
+  <text class="label" x="56" y="96">SYSINFO</text>
+  <text class="note" x="56" y="115">CPU, memory, disks, network</text>
+  <path class="line" d="M310 100 C345 100 345 185 380 185"/>
+  <rect class="box" x="40" y="140" width="270" height="56" rx="4"/>
+  <text class="label" x="56" y="164">PDH COUNTERS</text>
+  <text class="note" x="56" y="183">GPU engine load, VRAM, CPU clock</text>
+  <path class="line" d="M310 168 C345 168 345 210 380 210"/>
+  <rect class="box" x="40" y="208" width="270" height="56" rx="4"/>
+  <text class="label" x="56" y="232">WMI</text>
+  <text class="note" x="56" y="251">thermal zone temperature</text>
+  <path class="line" d="M310 236 C345 236 345 235 380 235"/>
+  <rect class="box" x="40" y="276" width="270" height="56" rx="4"/>
+  <text class="label" x="56" y="300">ETW EVENTS</text>
+  <text class="note" x="56" y="319">DXGI presents, DxgKrnl flips</text>
+  <path class="line" d="M310 304 C345 304 345 260 380 260"/>
+  <rect class="box" x="40" y="344" width="270" height="56" rx="4"/>
+  <text class="label" x="56" y="368">ICMP ECHO</text>
+  <text class="note" x="56" y="387">1.1.1.1 by default, every 5 s</text>
+  <path class="line" d="M310 372 C345 372 345 285 380 285"/>
+  <rect class="hub" x="380" y="165" width="190" height="140" rx="4"/>
+  <text class="label mid" x="475.0" y="227">COLLECTOR</text>
+  <text class="label mid" x="475.0" y="245">THREADS</text>
+  <text class="note mid" x="475.0" y="269">no process handles</text>
+  <path class="signal" d="M570 235 L640 235"/>
+  <text class="corner" x="640" y="60">THE WINDOW</text>
+  <rect class="win" x="640" y="72" width="280" height="356" rx="4"/>
+  <text class="label" x="652" y="91">BS Computer Monitor</text>
+  <line class="rule" x1="640" y1="100" x2="920" y2="100"/>
+  <text class="card" x="652" y="128">CPU</text>
+  <rect class="bar" x="704" y="120" width="106" height="8" rx="2"/>
+  <rect class="fill" x="704" y="120" width="36" height="8" rx="2"/>
+  <polyline class="spark" points="824.4,126.5 831.4,131.4 838.3,129.2 845.3,135.2 852.3,134.7 859.2,136.6 866.2,136.6 873.2,136.5 880.1,136.6 887.1,136.6 894.1,136.6 901.0,136.6 908.0,136.6"/>
+  <text class="card" x="652" y="168">MEM</text>
+  <rect class="bar" x="704" y="160" width="106" height="8" rx="2"/>
+  <rect class="fill" x="704" y="160" width="55" height="8" rx="2"/>
+  <polyline class="spark" points="824.4,167.8 831.4,161.4 838.3,166.6 845.3,163.7 852.3,169.5 859.2,173.1 866.2,166.1 873.2,170.1 880.1,168.2 887.1,168.7 894.1,169.4 901.0,169.5 908.0,173.8"/>
+  <text class="card" x="652" y="208">FPS</text>
+  <rect class="bar" x="704" y="200" width="106" height="8" rx="2"/>
+  <polyline class="spark" points="824.4,204.5 831.4,206.3 838.3,211.4 845.3,206.2 852.3,213.1 859.2,213.1 866.2,207.5 873.2,213.4 880.1,212.6 887.1,211.0 894.1,216.6 901.0,216.6 908.0,213.8"/>
+  <text class="card" x="652" y="248">GPU</text>
+  <rect class="bar" x="704" y="240" width="106" height="8" rx="2"/>
+  <rect class="fill" x="704" y="240" width="44" height="8" rx="2"/>
+  <polyline class="spark" points="824.4,243.0 831.4,244.0 838.3,242.9 845.3,247.0 852.3,242.6 859.2,238.1 866.2,236.0 873.2,240.7 880.1,240.4 887.1,242.8 894.1,246.3 901.0,240.0 908.0,233.0"/>
+  <text class="card" x="652" y="288">NET</text>
+  <rect class="bar" x="704" y="280" width="106" height="8" rx="2"/>
+  <rect class="fill" x="704" y="280" width="13" height="8" rx="2"/>
+  <polyline class="spark" points="824.4,284.7 831.4,283.8 838.3,277.9 845.3,278.4 852.3,278.3 859.2,277.0 866.2,281.5 873.2,281.3 880.1,279.5 887.1,275.4 894.1,281.0 901.0,283.8 908.0,289.5"/>
+  <text class="card" x="652" y="328">DISK</text>
+  <rect class="bar" x="704" y="320" width="106" height="8" rx="2"/>
+  <rect class="fill" x="704" y="320" width="67" height="8" rx="2"/>
+  <polyline class="spark" points="824.4,324.4 831.4,322.2 838.3,319.8 845.3,324.8 852.3,331.7 859.2,333.4 866.2,336.6 873.2,332.2 880.1,329.6 887.1,328.2 894.1,327.3 901.0,325.1 908.0,330.0"/>
+  <text class="card" x="652" y="368">TEMP</text>
+  <rect class="bar" x="704" y="360" width="106" height="8" rx="2"/>
+  <rect class="fill" x="704" y="360" width="59" height="8" rx="2"/>
+  <polyline class="spark" points="824.4,367.4 831.4,364.8 838.3,362.2 845.3,357.3 852.3,361.7 859.2,365.5 866.2,370.4 873.2,374.3 880.1,371.0 887.1,376.2 894.1,375.7 901.0,376.6 908.0,376.6"/>
+  <text class="card" x="652" y="408">PING</text>
+  <rect class="bar" x="704" y="400" width="106" height="8" rx="2"/>
+  <rect class="fill" x="704" y="400" width="19" height="8" rx="2"/>
+  <polyline class="spark" points="824.4,409.5 831.4,406.7 838.3,404.5 845.3,398.4 852.3,401.6 859.2,405.0 866.2,401.7 873.2,399.5 880.1,402.3 887.1,399.7 894.1,401.1 901.0,397.2 908.0,402.6"/>
+  <text class="corner" x="20" y="452">SOURCE: SRC/COLLECTOR.RS, FPS_COLLECTOR.RS, PING_COLLECTOR.RS</text>
+  <text class="corner end" x="940" y="452">BARS AND LINES ILLUSTRATIVE</text>
+</svg>

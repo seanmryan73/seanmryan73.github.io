@@ -4,13 +4,13 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; img-src 'self' https://img.shields.io; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BagPipes — small apps by Sean Ryan. Desktop tools and web apps for gaming and content creation.">
+  <meta name="description" content="BagPipes — small apps by Sean Ryan. A Windows system monitor and a board game scorer.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://seanmryan73.github.io/">
   <meta property="og:title" content="BagPipes — Apps by Sean Ryan">
-  <meta property="og:description" content="Small apps. Built right. Desktop tools and web apps for gaming and content creation.">
-  <meta property="og:image" content="https://seanmryan73.github.io/figures/vchanger/poster.png">
-  <meta property="og:image:alt" content="Schematic of BS-VChanger's audio path, from microphone through effect stages to a monitor speaker and VB-CABLE.">
+  <meta property="og:description" content="Small apps. Built right. A Windows system monitor and a board game scorer.">
+  <meta property="og:image" content="https://seanmryan73.github.io/figures/computer-monitor/data-path.png">
+  <meta property="og:image:alt" content="Schematic of where BS-ComputerMonitor's numbers come from: five Windows sources feed the app's collector threads, which fill eight cards.">
   <title>BagPipes — Apps by Sean Ryan</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -29,19 +29,19 @@
   <section class="hero">
     <p class="eyebrow">Personal software projects</p>
     <h1>Small apps.<br><span>Built right.</span></h1>
-    <p>Desktop tools and web apps for gaming and content creation.</p>
+    <p>A Windows system monitor and a board game scorer.</p>
   </section>
 
   <figure class="figure-sheet">
     <div class="figure-frame">
       <picture>
-        <source media="(max-width: 560px)" srcset="figures/vchanger/poster-phone.svg" width="400" height="700">
-        <img src="figures/vchanger/poster.svg" width="960" height="470" alt="Schematic of BS-VChanger's audio path using the Deep Voice profile. A microphone feeds six effect stages: clean mic, noise suppression, pitch at minus 4 semitones and compressor are on, while reverb and gain are bypassed. A splitter then feeds a monitor speaker and VB-CABLE.">
+        <source media="(max-width: 560px)" srcset="figures/computer-monitor/data-path-phone.svg" width="400" height="776">
+        <img src="figures/computer-monitor/data-path.svg" width="960" height="470" alt="Schematic of where BS-ComputerMonitor's numbers come from. Five Windows sources, sysinfo for CPU, memory, disks and network, PDH counters for GPU load, VRAM and CPU clock, WMI for temperature, ETW events for FPS, and ICMP echo for ping, feed the app's collector threads. They fill eight cards in the window: CPU, MEM, FPS, GPU, NET, DISK, TEMP and PING.">
       </picture>
     </div>
     <figcaption class="figure-caption">
-      How BS-VChanger routes your voice, shown with six of its 17 effects. Each profile switches
-      effects on and sets their values; this is the built-in Deep Voice profile.
+      Where BS-ComputerMonitor's numbers come from. Everything is read from Windows itself, without
+      opening other programs. The bars and lines in the cards are illustrative, not readings.
     </figcaption>
   </figure>
 
@@ -76,33 +76,6 @@
       </div>
     </div>
 
-    <!-- BS-VChanger -->
-    <div class="app-card">
-      <div class="app-header">
-        <div class="app-icon vchg">VC</div>
-        <div>
-          <div class="app-name">BS-VChanger</div>
-          <div class="app-type">Windows Desktop App &mdash; Real-time voice changer</div>
-        </div>
-      </div>
-      <p class="app-desc">
-        Real-time voice changer with 27 built-in profiles and 17 DSP effects, including
-        RNNoise-based noise suppression, pitch shifting, and reverb. Routes processed audio
-        to speakers/headphones and to VB-CABLE for use in Teams, Discord, Zoom, or OBS.
-        Ships as a single ~5&nbsp;MB standalone EXE &mdash; no installer.
-      </p>
-      <div class="tag-row">
-        <span class="tag">Rust</span>
-        <span class="tag">Windows</span>
-        <span class="tag">WASAPI</span>
-        <span class="tag">Audio DSP</span>
-      </div>
-      <div class="app-links">
-        <a href="https://github.com/seanmryan73/BS-VChanger-Rust/releases/latest/download/bs-vchanger.exe" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download</a>
-        <a href="https://github.com/seanmryan73/BS-VChanger-Rust" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <img class="release-badge" src="https://img.shields.io/github/v/release/seanmryan73/BS-VChanger-Rust?style=flat-square&amp;label=latest&amp;labelColor=142437&amp;color=29405a" height="20" alt="Latest BS-VChanger release version">
-      </div>
-    </div>
 
     <!-- BS-ComputerMonitor -->
     <div class="app-card">
@@ -127,36 +100,10 @@
       <div class="app-links">
         <a href="https://github.com/seanmryan73/BS-ComputerMonitor/releases/latest/download/bc-computer-monitor.exe" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download</a>
         <a href="https://github.com/seanmryan73/BS-ComputerMonitor" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <img class="release-badge" src="https://img.shields.io/github/v/release/seanmryan73/BS-ComputerMonitor?style=flat-square&amp;label=latest&amp;labelColor=142437&amp;color=29405a" height="20" alt="Latest BS-ComputerMonitor release version">
+        <img class="release-badge" src="https://img.shields.io/github/v/release/seanmryan73/BS-ComputerMonitor?style=flat-square&amp;label=latest&amp;labelColor=2b2b2b&amp;color=5b9683" height="20" alt="Latest BS-ComputerMonitor release version">
       </div>
     </div>
 
-    <!-- BagPipes TikTok Auto -->
-    <div class="app-card">
-      <div class="app-header">
-        <div class="app-icon tiktok">BT</div>
-        <div>
-          <div class="app-name">BagPipes TikTok Auto</div>
-          <div class="app-type">Windows Desktop App &mdash; Video pipeline</div>
-        </div>
-      </div>
-      <p class="app-desc">
-        Crops horizontal Fortnite gameplay clips to 9:16 vertical format using ffmpeg and
-        uploads them to TikTok automatically via the Content Posting API. Built with Rust
-        and egui; OAuth 2.0 with PKCE handles TikTok authentication.
-      </p>
-      <div class="tag-row">
-        <span class="tag">Rust</span>
-        <span class="tag">Windows</span>
-        <span class="tag">TikTok API</span>
-        <span class="tag">ffmpeg</span>
-      </div>
-      <div class="app-links">
-        <span class="status-chip">In development</span>
-        <a href="terms.html" class="btn btn-ghost">Terms</a>
-        <a href="privacy.html" class="btn btn-ghost">Privacy Policy</a>
-      </div>
-    </div>
 
   </div>
 
@@ -164,18 +111,18 @@
    <div class="download-help-panel">
     <h2 id="download-help-title" class="section-label">If Windows blocks a download</h2>
     <p>
-      BS-VChanger and BS-ComputerMonitor aren't code-signed yet, so Windows and your browser
-      warn about them. They are safe to run if you trust this source, and the code is on GitHub.
+      BS-ComputerMonitor isn't code-signed yet, so Windows and your browser
+      warn about it. They are safe to run if you trust this source, and the code is on GitHub.
     </p>
     <ol>
       <li><strong>Browser says the file "isn't commonly downloaded":</strong> open Downloads, choose
         <strong>&hellip;</strong> next to the file, then <strong>Keep</strong> (in Edge, <strong>Show more</strong> &rarr; <strong>Keep anyway</strong>).</li>
       <li><strong>"Windows protected your PC":</strong> choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
-      <li><strong>User Account Control</strong> (BS-ComputerMonitor only) shows "Unknown publisher": choose
+      <li><strong>User Account Control</strong> shows "Unknown publisher": choose
         <strong>Yes</strong>. It needs administrator rights to read GPU load, temperatures and FPS.</li>
     </ol>
     <p class="download-help-note">
-      Each release page lists the file's SHA-256 checksum, so you can check the download wasn't corrupted.
+      The release page lists the file's SHA-256 checksum, so you can check the download wasn't corrupted.
     </p>
    </div>
   </section>
